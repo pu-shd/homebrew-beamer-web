@@ -2,7 +2,6 @@ class BeamerWeb < Formula
   desc "Turn a Beamer PDF and its movies into one offline HTML presentation"
   homepage "https://github.com/pu-shd/beamer-web"
   url "https://github.com/pu-shd/beamer-web/releases/download/v0.4.1/beamer-web.tar.gz"
-  version "0.4.1"
   sha256 "645b2a25c1566eac72bc8b7817b9c16e15b970dd1087ddef2246b5662a4f299b"
 
   depends_on :macos
